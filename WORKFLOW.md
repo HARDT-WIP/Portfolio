@@ -142,8 +142,8 @@ Minimum bar: no broken references, changed pages screenshot-checked,
   to communicate workflow while the actual work is under NDA. Owner
   fact-checked the step copy 2026-07-18. Replace steps with real project
   cards as NDA work gets cleared.
-- CV PDF (`images/index/CV_Samuel_Engelhardt.pdf`) confirmed current as of
-  2026-07-18 (includes the Scott Sports role). When a role changes, the CV
+- CV PDF (`images/index/CV_Samuel_Engelhardt.pdf`) updated from the owner-
+  provided CV on 2026-12-22. When a role changes, the CV
   export and the About facts must be updated together.
 - Homepage carries JSON-LD Person schema in `<head>` — update `worksFor`
   when the current employer changes.
